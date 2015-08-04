@@ -2,6 +2,7 @@ Welcome to the CDL wiki!
 
 L'application CDL est un "fork" de fosdem-companion pour ubuntu-touch.
 Voir : https://archive.fosdem.org/2015/schedule/mobile/
+https://github.com/cbeyls/fosdem-companion-android
 
 ## L'application
 https://uappexplorer.com/app/cdl.jonathan-wiedemann
