@@ -5,8 +5,7 @@ Voir : https://archive.fosdem.org/2015/schedule/mobile/
 
 ## L'application
 https://uappexplorer.com/app/cdl.jonathan-wiedemann
-![](https://myapps.developer.ubuntu.com/site_media/appmedia/2015/07/screenshot20150725_223748909.png)
-![](https://myapps.developer.ubuntu.com/site_media/appmedia/2015/08/screenshot20150803_224107510.png)
+![](https://myapps.developer.ubuntu.com/site_media/appmedia/2015/07/screenshot20150725_223748909.png)![](https://myapps.developer.ubuntu.com/site_media/appmedia/2015/08/screenshot20150803_224107510.png)
 
 L'application est facilement modifiable pour s'adapter à n'importe quel événement.
 
